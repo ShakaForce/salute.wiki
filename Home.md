@@ -1,5 +1,4 @@
-/*
-	Requirements:
+	**Requirements**:
 	    Build a small useful framework to exercise deeper 
 	    knowledge of key JavaScrip concepts
 	    
@@ -10,4 +9,3 @@
         3. Reusable library/framework.
         4. Easy to type 'S$()' structure
         5. Must recognize/support jQuery
-*/
